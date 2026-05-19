@@ -28,3 +28,104 @@
 .animate-delay-3 {
   animation-delay: 0.3s;
 }
+
+.logo-brand {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.logo-brand__icon {
+  display: block;
+  height: 2.5rem;
+  width: auto;
+  object-fit: contain;
+}
+
+@media (min-width: 640px) {
+  .logo-brand__icon {
+    height: 3rem;
+  }
+}
+
+.logo-brand__name {
+  margin-top: 0.35rem;
+  font-family: var(--font-display);
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+
+@media (min-width: 640px) {
+  .logo-brand__name {
+    font-size: 0.8rem;
+  }
+}
+
+.logo-brand__title-row {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin-top: 0.2rem;
+}
+
+.logo-brand__line {
+  height: 1px;
+  width: 1.1rem;
+  flex-shrink: 0;
+  background: linear-gradient(
+    to right,
+    transparent,
+    var(--color-brand-400) 35%,
+    var(--color-brand-400) 65%,
+    transparent
+  );
+}
+
+.logo-brand__title {
+  font-family: var(--font-display);
+  font-size: 0.48rem;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  line-height: 1;
+  text-transform: uppercase;
+  color: var(--color-brand-400);
+  white-space: nowrap;
+}
+
+@media (min-width: 640px) {
+  .logo-brand__title {
+    font-size: 0.52rem;
+  }
+}
+
+.logo-brand--light .logo-brand__name {
+  color: var(--color-ink);
+}
+
+.logo-brand--dark .logo-brand__name {
+  color: #ffffff;
+}
+
+.logo-brand--footer.logo-brand {
+  align-items: center;
+}
+
+@media (min-width: 640px) {
+  .logo-brand--footer.logo-brand {
+    align-items: flex-start;
+  }
+}
+
+.logo-brand--footer .logo-brand__icon {
+  height: 3rem;
+}
+
+@media (min-width: 640px) {
+  .logo-brand--footer .logo-brand__icon {
+    height: 3.5rem;
+  }
+}

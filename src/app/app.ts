@@ -10,7 +10,7 @@ export class App {
   protected readonly menuOpen = signal(false);
 
   protected readonly whatsappUrl =
-    'https://wa.me/5579999999999?text=Ol%C3%A1%20Larissa!%20Vi%20seu%20site%20e%20gostaria%20de%20saber%20mais%20sobre%20o%20treinamento%20personalizado.';
+    'https://wa.me/557981383560?text=Ol%C3%A1%20Larissa!%20Vi%20seu%20site%20e%20gostaria%20de%20saber%20mais%20sobre%20o%20treinamento%20personalizado.';
 
   protected readonly navLinks = [
     { label: 'Início', href: '#inicio' },
